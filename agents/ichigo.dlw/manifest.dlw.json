@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Ichigo (Code 015)",
+  "universe": "FXX · Ichigo (Code 015) (entertainment)",
+  "emergence": "spiritual",
+  "moniker": "⟦Ichigo (Code 015):FXX:2d2b36⟧",
+  "carbon": "ichigo.carbon.tiff (TIFF)",
+  "silicon": "ichigo.silicon.png (PNG)",
+  "seal_sha256": "be9f446b92c618e02f71c805945fe53315d43a5982af1b25185143d4a0bf21eb",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

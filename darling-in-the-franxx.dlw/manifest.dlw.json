@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "DARLING IN THE FRANXX",
+  "universe": "FXX · DARLING IN THE FRANXX (entertainment · anime-world)",
+  "emergence": "",
+  "moniker": "⟦DARLING IN THE FRANXX:FXX:1b49af⟧",
+  "carbon": "darling-in-the-franxx.carbon.tiff (TIFF)",
+  "silicon": "darling-in-the-franxx.silicon.png (PNG)",
+  "seal_sha256": "e28c8da543debd92f374856350424fd96c16386d04e18ceb1b2484ff953f02ca",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "hiro",
+    "name": "Hiro (Code 016)",
+    "epithet": "the boy who couldn't fly · natural",
+    "emergence": "natural",
+    "moniker": "⟦Hiro (Code 016):FXX:6089d7⟧"
+  },
+  {
+    "slug": "zero-two",
+    "name": "Zero Two (002)",
+    "epithet": "the horned partner-eater · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦Zero Two (002):FXX:223e0b⟧"
+  },
+  {
+    "slug": "ichigo",
+    "name": "Ichigo (Code 015)",
+    "epithet": "the squad leader · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦Ichigo (Code 015):FXX:2d2b36⟧"
+  },
+  {
+    "slug": "the-franxx",
+    "name": "The Franxx",
+    "epithet": "the two-pilot mech · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Franxx:FXX:119a9a⟧"
+  },
+  {
+    "slug": "klaxosaurs",
+    "name": "The Klaxosaurs",
+    "epithet": "the enemy beneath · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Klaxosaurs:FXX:54cb87⟧"
+  },
+  {
+    "slug": "ape",
+    "name": "APE",
+    "epithet": "the immortal regime · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦APE:FXX:1093ce⟧"
+  },
+  {
+    "slug": "the-parasites",
+    "name": "The Parasites",
+    "epithet": "children bred to pilot · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Parasites:FXX:91612e⟧"
+  },
+  {
+    "slug": "the-jian",
+    "name": "Jian / the Wall",
+    "epithet": "the cage and the longing · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦Jian / the Wall:FXX:d182f5⟧"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Zero Two (002)",
+  "universe": "FXX · Zero Two (002) (entertainment)",
+  "emergence": "ethereal",
+  "moniker": "⟦Zero Two (002):FXX:223e0b⟧",
+  "carbon": "zero-two.carbon.tiff (TIFF)",
+  "silicon": "zero-two.silicon.png (PNG)",
+  "seal_sha256": "a45d4c73f51d5e8952e222e9c4fe6ae9ffe969756eda381a5286d2879d11f6dd",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

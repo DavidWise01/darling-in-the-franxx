@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Hiro (Code 016)",
+  "universe": "FXX · Hiro (Code 016) (entertainment)",
+  "emergence": "natural",
+  "moniker": "⟦Hiro (Code 016):FXX:6089d7⟧",
+  "carbon": "hiro.carbon.tiff (TIFF)",
+  "silicon": "hiro.silicon.png (PNG)",
+  "seal_sha256": "b469c6133be8ad51e2498068d63b0038bdac34e35c14dbe3854aeef928e83c45",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

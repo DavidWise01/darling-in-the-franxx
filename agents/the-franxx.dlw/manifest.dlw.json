@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Franxx",
+  "universe": "FXX · The Franxx (entertainment)",
+  "emergence": "electrical",
+  "moniker": "⟦The Franxx:FXX:119a9a⟧",
+  "carbon": "the-franxx.carbon.tiff (TIFF)",
+  "silicon": "the-franxx.silicon.png (PNG)",
+  "seal_sha256": "ede627660bab6fee3646cf496f5979e23cfc54e11473f172565b5dd71338cece",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

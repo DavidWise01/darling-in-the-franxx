@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Klaxosaurs",
+  "universe": "FXX · The Klaxosaurs (entertainment)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Klaxosaurs:FXX:54cb87⟧",
+  "carbon": "klaxosaurs.carbon.tiff (TIFF)",
+  "silicon": "klaxosaurs.silicon.png (PNG)",
+  "seal_sha256": "a77b8803fbb7a41d1d440a1a488d049d9494e0211201457a85ee0f59c2156370",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

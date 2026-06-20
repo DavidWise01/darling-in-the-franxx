@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "APE",
+  "universe": "FXX · APE (entertainment)",
+  "emergence": "ethereal",
+  "moniker": "⟦APE:FXX:1093ce⟧",
+  "carbon": "ape.carbon.tiff (TIFF)",
+  "silicon": "ape.silicon.png (PNG)",
+  "seal_sha256": "adaa39b788d9bae92133ae0f9ae4e8bfc69198a0a8578549947f66c12926d957",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
