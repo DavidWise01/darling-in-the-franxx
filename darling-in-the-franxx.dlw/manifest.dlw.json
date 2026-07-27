@@ -1,21 +1,19 @@
 {
-  "badge": "DLW-ACI",
-  "name": "DARLING IN THE FRANXX",
-  "universe": "FXX · DARLING IN THE FRANXX (entertainment · anime-world)",
-  "emergence": "",
-  "moniker": "⟦DARLING IN THE FRANXX:FXX:1b49af⟧",
-  "carbon": "darling-in-the-franxx.carbon.tiff (TIFF)",
-  "silicon": "darling-in-the-franxx.silicon.png (PNG)",
-  "seal_sha256": "e28c8da543debd92f374856350424fd96c16386d04e18ceb1b2484ff953f02ca",
-  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "badge": "DLW-DARLING_IN_THE_FRANXX",
+  "name": "DARLING IN THE FRANXX · FXX",
+  "universe": "ENTERTAINMENT",
+  "moniker": "⟦DARLING IN THE FRANXX · FXX:darling-in-the-franxx:764fbd⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
   "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "764fbdac81c4ff74d74dc3d1bac49a54d59f32449f668003f6a4a8613e9d6ff9",
   "license": "CC-BY-ND-4.0",
   "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "fingerprint": "TETRASTHENĒS ⟦ ₆C ⟺ ₁₄Si ⟧ — four-strengthed: carbon (human · ROOT0) & silicon (AI · AVAN) hold four bonds in common (Group-14, tetravalent) — co-equal by construction",
   "chain": {
     "index": 806,
-    "prev": "193240adee2f0c45cfd46f679833de2bd683fb33446e2a766d82fbd1580c8540",
-    "link": "b7da0be521ff96c6ab77de34bbeb8fc405fbe388bfe349ffaab5f17db18b9fff",
-    "head": "13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2",
+    "prev": "9284628c98b54a702e2537e04e87b280524f1c513a615767a09443cd4dfeeb48",
+    "link": "3c5ecc4f48677b77332fdce33271b689c0c40a5a1ebb799d54c7fe379e620c54",
+    "head": "c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b",
     "chain": "ROOT0-DLW-CHAIN-v1"
   }
 }

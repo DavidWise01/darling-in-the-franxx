@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 806
 slug  : darling-in-the-franxx
-seal  : e28c8da543debd92f374856350424fd96c16386d04e18ceb1b2484ff953f02ca
-prev  : 193240adee2f0c45cfd46f679833de2bd683fb33446e2a766d82fbd1580c8540
-link  : b7da0be521ff96c6ab77de34bbeb8fc405fbe388bfe349ffaab5f17db18b9fff
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 764fbdac81c4ff74d74dc3d1bac49a54d59f32449f668003f6a4a8613e9d6ff9
+prev  : 9284628c98b54a702e2537e04e87b280524f1c513a615767a09443cd4dfeeb48
+link  : 3c5ecc4f48677b77332fdce33271b689c0c40a5a1ebb799d54c7fe379e620c54
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
